@@ -3,7 +3,7 @@
 
 package:
   name: r-ttr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 89732b9c359bae2f41cd23db649f0897c10fab0702d780c4c25a997322710284
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
